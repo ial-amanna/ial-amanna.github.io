@@ -23,8 +23,8 @@
     </div>
   </header>
 
-  <p class="lead">I work on reliable 3D and 4D reconstruction.</p>
-  <p>Looking for a 2027 research internship in 3D vision.</p>
+  <p class="lead">I work on reliable 3D and 4D reconstruction, and on 3D detection with foundation models.</p>
+  <p class="open">Looking for a 2027 research internship in 3D vision</p>
 
   <nav aria-label="Links">
     <a href="https://scholar.google.com/citations?user=cwl2lDIAAAAJ">Scholar</a>
@@ -33,26 +33,77 @@
     <a href="mailto:annamalai.lakshmanan@tu-berlin.de">Email</a>
   </nav>
 
+  <ul class="brands" aria-label="Universities">
+    <li><a href="https://www.tu.berlin/en/"><img src="/logos/tub.svg" alt=""><b>TU Berlin</b><span>PhD, now</span></a></li>
+    <li><a href="https://ethz.ch/en.html"><img src="/logos/ethz.png" alt=""><b>ETH Zürich</b><span>MSc, 2024</span></a></li>
+    <li><a href="https://www.toyota-ti.ac.jp/english/"><img src="/logos/tti.jpg" alt=""><b>TTI Japan</b><span>Research, 2021</span></a></li>
+  </ul>
+
+  <section aria-labelledby="experience">
+    <h2 id="experience">Experience</h2>
+    <ul class="places">
+      <li><img src="/logos/tub.svg" width="52" height="52" alt=""><div><h3><a href="https://www.tu.berlin/en/">TU Berlin</a>, with <a href="https://www.hhi.fraunhofer.de/en/">Fraunhofer HHI</a></h3><p>Doctoral researcher in 3D computer vision, advised by Prof. Olaf Hellwich.</p></div><span>2025 – now</span></li>
+      <li><img src="/logos/ikim.png" width="52" height="52" alt=""><div><h3><a href="https://www.ikim.uk-essen.de/">IKIM, University Hospital Essen</a></h3><p>Breast cancer subtyping with graph neural networks on cell graphs.</p></div><span>2025</span></li>
+      <li><img src="/logos/hitachi.jpg" width="52" height="52" alt=""><div><h3><a href="https://www.hitachienergy.com/">Hitachi Energy</a></h3><p>Physics-informed networks for transformer temperatures, used to decide where sensors go.</p></div><span>2023</span></li>
+      <li><img src="/logos/tti.jpg" width="52" height="52" alt=""><div><h3><a href="https://www.toyota-ti.ac.jp/english/">Toyota Technological Institute</a></h3><p>Thermal and visible camera fusion to forecast pedestrians and scenes. Three papers.</p></div><span>2020 – 2021</span></li>
+    </ul>
+  </section>
+
   <section aria-labelledby="papers">
-    <h2 id="papers">Papers</h2>
-    <ul>
+    <h2 id="papers">Papers and talks</h2>
+    <ul class="papers">
       <li><a href="https://arxiv.org/abs/2304.02736">Image Stabilization for Hololens Camera in Remote Collaboration</a><span>arXiv 2023</span></li>
       <li><a href="https://doi.org/10.1109/IV48863.2021.9575780">Deep Fusion-based Visible and Thermal Camera Forecasting using Seq2Seq GAN</a><span>IEEE IV 2021</span></li>
       <li><a href="https://doi.org/10.1115/1.4052529">Deep Visible and Thermal Camera-Based Optimal Semantic Segmentation Using Semantic Forecasting</a><span>ASME JAVS 2021</span></li>
       <li><a href="https://doi.org/10.1007/978-3-030-69756-3_9">Visible and Thermal Camera-Based Jaywalking Estimation Using a Hierarchical Deep Learning Framework</a><span>ACCV Workshops 2020</span></li>
+      <li><b>Deep-Sensor Fusion of Thermal and Visible Camera for Autonomous Driving</b><span>Talk, NVIDIA GTC 2021</span></li>
     </ul>
   </section>
 
-  <section aria-labelledby="path">
-    <h2 id="path">Background</h2>
-    <dl>
-      <div><dt>2025 – now</dt><dd><b><a href="https://www.tu.berlin/en/">TU Berlin</a></b>, with <a href="https://www.hhi.fraunhofer.de/en/">Fraunhofer HHI</a><br>PhD, 3D computer vision</dd></div>
-      <div><dt>2025</dt><dd><b><a href="https://www.ikim.uk-essen.de/">IKIM Essen</a></b><br>Graph networks for breast cancer subtyping</dd></div>
-      <div><dt>2023</dt><dd><b><a href="https://www.hitachienergy.com/">Hitachi Energy</a></b><br>Physics-informed networks for transformers</dd></div>
-      <div><dt>2021 – 2024</dt><dd><b><a href="https://ethz.ch/en.html">ETH Zürich</a></b><br>MSc, Electrical Engineering and IT</dd></div>
-      <div><dt>2020 – 2021</dt><dd><b><a href="https://www.toyota-ti.ac.jp/english/">Toyota Technological Institute</a></b><br>Thermal and visible camera fusion for driving</dd></div>
-      <div><dt>2016 – 2020</dt><dd><b>PSG College of Technology</b><br>BE, Robotics and Automation</dd></div>
-    </dl>
+  <section aria-labelledby="projects">
+    <h2 id="projects">Projects</h2>
+    <div class="v3">
+      <h3>3D vision</h3>
+      <ul class="cards">
+        <li><h4>Neural mapping for robots</h4><p>NeRF-based SLAM from RGB-D, with the global map in under 50 ms.</p><span>ETH Autonomous Systems Lab</span></li>
+        <li><h4><a href="https://arxiv.org/abs/2304.02736">AR telepresence on HoloLens</a></h4><p>Scene reconstruction and image enhancement for remote viewers.</p><span>arXiv 2023</span></li>
+        <li><h4>3D human motion prediction</h4><p>Graph encoder and LSTM decoder, with 16% lower error than earlier methods.</p><span>AMASS and Human3.6M</span></li>
+        <li><h4>Object detection from lidar</h4><p>A two-stage network on point clouds, based on PointNet.</p><span>Autonomous driving course</span></li>
+      </ul>
+    </div>
+    <div class="ml">
+      <h3>Vision and learning</h3>
+      <ul class="cards">
+        <li><h4>Medical device usability testing</h4><p>Activity and object recognition from eye-tracking glasses.</p><span>ETH Product Development</span></li>
+        <li><h4>Semantics and depth together</h4><p>One network for both segmentation and depth.</p><span>Autonomous driving course</span></li>
+        <li><h4>Object detection on microcontrollers</h4><p>A YOLO model quantized to int8 on MAX78000 and STM32.</p><span>ETH Zürich</span></li>
+        <li><h4>Commodity price forecasts</h4><p>Time series models for conflict zones, to help NGOs plan aid.</p><span>Hack4Good</span></li>
+        <li><h4>Power grid benchmarks</h4><p>Datasets for testing graph neural networks on power grids.</p><span>ETH Reliability and Risk Engineering</span></li>
+        <li><h4>Financial data analysis</h4><p>Charts and LLM features that keep people in the loop.</p><span>University of Zürich</span></li>
+      </ul>
+    </div>
+    <div class="ro">
+      <h3>Robotics and movement</h3>
+      <ul class="cards">
+        <li><h4>Robotic leg exoskeleton</h4><p>Force field and computed torque control, designed and simulated.</p><span>IIT Bombay</span></li>
+        <li><h4><a href="https://drive.google.com/file/d/1fx4CJ_HaKcPPwmtVXWCNSzUxdKa7LrnV/view">Gait analysis</a></h4><p>Stability of people with paraplegic gait, from motion capture and a balance board.</p><span>IIT Gandhinagar</span></li>
+        <li><h4>Activity from wearables</h4><p>Step count, activity and path recognition from motion sensors.</p><span>ETH Product Development</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <ul class="places">
+      <li><img src="/logos/tub.svg" width="52" height="52" alt=""><div><h3><a href="https://www.tu.berlin/en/">TU Berlin</a></h3><p>PhD, Computer Science</p></div><span>2025 – now</span></li>
+      <li><img src="/logos/ethz.png" width="52" height="52" alt=""><div><h3><a href="https://ethz.ch/en.html">ETH Zürich</a></h3><p>MSc, Electrical Engineering and Information Technology</p></div><span>2021 – 2024</span></li>
+      <li><img src="/logos/psg.png" width="52" height="52" alt=""><div><h3>PSG College of Technology</h3><p>BE, Robotics and Automation</p></div><span>2016 – 2020</span></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="teaching">
+    <h2 id="teaching">Teaching</h2>
+    <p>Teaching assistant for Automatic Image Analysis, Photogrammetric Computer Vision and Digital Image Processing, with more than 300 students. I also supervise two master's theses.</p>
   </section>
 </main>
 </body>
